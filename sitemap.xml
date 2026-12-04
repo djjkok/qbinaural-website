@@ -60,4 +60,76 @@
   <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/legal/?lang=pl"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/legal/?lang=en"/>
 </url>
+<url>
+  <loc>https://qbinaural.com/binaural-beats/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/binaural-beats/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/dzwieki-binauralne/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/binaural-beats/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/pl/dzwieki-binauralne/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/binaural-beats/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/dzwieki-binauralne/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/binaural-beats/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/focus/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/focus/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/koncentracja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/focus/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/pl/koncentracja/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/focus/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/koncentracja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/focus/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/sleep/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/sleep/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/sen/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/sleep/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/pl/sen/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/sleep/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/sen/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/sleep/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/meditation/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/meditation/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/medytacja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/meditation/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/pl/medytacja/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/meditation/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/medytacja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/meditation/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/no-subscription/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/no-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/bez-abonamentu/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/no-subscription/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/pl/bez-abonamentu/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/no-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/bez-abonamentu/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/no-subscription/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/listen/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/listen/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/odsluch/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/listen/"/>
+</url>
+<url>
+  <loc>https://qbinaural.com/pl/odsluch/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://qbinaural.com/listen/"/>
+  <xhtml:link rel="alternate" hreflang="pl" href="https://qbinaural.com/pl/odsluch/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://qbinaural.com/listen/"/>
+</url>
 </urlset>
